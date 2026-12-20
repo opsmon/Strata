@@ -1,0 +1,3 @@
+[submodule "ports/metax-c550"]
+	path = ports/metax-c550
+	url = https://github.com/opsmon/Strata-MetaX-C550.git
