@@ -25,6 +25,21 @@
 
 **Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed.
 
+### MetaX C550 community fork
+
+This fork follows [Niko1221/Strata](https://github.com/Niko1221/Strata). Please [star the original project](https://github.com/Niko1221/Strata) or [support its maintainer](https://github.com/sponsors/Niko1221).
+
+For one MetaX C550, the optional [MACA port](https://github.com/opsmon/Strata-MetaX-C550/tree/990ffc4b37c3adf72ba5f79fabb3c66738d85b3a) builds its own pinned Strata 0.1.84 source with the Q4S patch. The standard engine and installers below are unchanged. The C550 tests apply only to the pinned build.
+
+```bash
+git clone --recurse-submodules https://github.com/opsmon/Strata.git
+cd Strata/ports/metax-c550
+bash build-clean.sh
+bash gpu-check.sh
+```
+
+Review the [Linux, Docker and driver requirements](https://github.com/opsmon/Strata-MetaX-C550/tree/990ffc4b37c3adf72ba5f79fabb3c66738d85b3a#build-and-test) before running. Model weights are separate. See the [interactive C550 report](https://huggingface.co/spaces/opsmon/Strata-MetaX-C550) for measurements and their limits.
+
 ## Models
 
 We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits.
